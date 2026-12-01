@@ -5,35 +5,51 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Luften Window
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:openwindow-40.7128--74.006-1796072400@openwindow
-DTSTAMP:20261130T032529Z
-DTSTART:20261130T210000Z
-DTEND:20261201T030000Z
+UID:openwindow-40.7128--74.006-1796065200@openwindow
+DTSTAMP:20261201T065036Z
+DTSTART:20261130T190000Z
+DTEND:20261201T070000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 34°F\; highe
- st predicted indoor RH 43%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 26°F\; highe
+ st predicted indoor RH 45%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Open the windows (Mon\, Nov 30\, 2026\, 4:00 PM EST – Mon\, N
- ov 30\, 2026\, 10:00 PM EST)
+DESCRIPTION:Open the windows (Mon\, Nov 30\, 2026\, 2:00 PM EST – Tue\, D
+ ec 1\, 2026\, 2:00 AM EST)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:openwindow-40.7128--74.006-1796133600@openwindow
-DTSTAMP:20261130T032529Z
+DTSTAMP:20261201T065036Z
 DTSTART:20261201T140000Z
-DTEND:20261202T050000Z
+DTEND:20261202T000000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 27°F\; highe
- st predicted indoor RH 38%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 32°F\; highe
+ st predicted indoor RH 36%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Open the windows (Tue\, Dec 1\, 2026\, 9:00 AM EST – Wed\, De
- c 2\, 2026\, 12:00 AM EST)
+DESCRIPTION:Open the windows (Tue\, Dec 1\, 2026\, 9:00 AM EST – Tue\, De
+ c 1\, 2026\, 7:00 PM EST)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:openwindow-40.7128--74.006-1796223600@openwindow
+DTSTAMP:20261201T065036Z
+DTSTART:20261202T150000Z
+DTEND:20261203T200000Z
+SUMMARY:Windows OK
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 33°F\; highe
+ st predicted indoor RH 44%
+LOCATION:New York (example)
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Open the windows (Wed\, Dec 2\, 2026\, 10:00 AM EST – Thu\, D
+ ec 3\, 2026\, 3:00 PM EST)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
