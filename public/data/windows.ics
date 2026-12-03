@@ -5,35 +5,35 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Luften Window
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:openwindow-40.7128--74.006-1796223600@openwindow
-DTSTAMP:20261202T042447Z
-DTSTART:20261202T150000Z
-DTEND:20261203T030000Z
+UID:openwindow-40.7128--74.006-1796306400@openwindow
+DTSTAMP:20261203T045733Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 30°F\; highe
- st predicted indoor RH 39%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 36°F\; highe
+ st predicted indoor RH 42%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Open the windows (Wed\, Dec 2\, 2026\, 10:00 AM EST – Wed\, D
- ec 2\, 2026\, 10:00 PM EST)
+DESCRIPTION:Open the windows (Thu\, Dec 3\, 2026\, 9:00 AM EST – Thu\, De
+ c 3\, 2026\, 12:00 PM EST)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:openwindow-40.7128--74.006-1796346000@openwindow
-DTSTAMP:20261202T042447Z
-DTSTART:20261204T010000Z
-DTEND:20261204T050000Z
+UID:openwindow-40.7128--74.006-1796378400@openwindow
+DTSTAMP:20261203T045733Z
+DTSTART:20261204T100000Z
+DTEND:20261204T140000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 40°F\; highe
- st predicted indoor RH 45%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 38°F\; highe
+ st predicted indoor RH 44%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Open the windows (Thu\, Dec 3\, 2026\, 8:00 PM EST – Fri\, De
- c 4\, 2026\, 12:00 AM EST)
+DESCRIPTION:Open the windows (Fri\, Dec 4\, 2026\, 5:00 AM EST – Fri\, De
+ c 4\, 2026\, 9:00 AM EST)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
