@@ -6,9 +6,9 @@ X-WR-CALNAME:Luften Window
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:openwindow-40.7128--74.006-1796533200@openwindow
-DTSTAMP:20261206T132429Z
+DTSTAMP:20261206T215001Z
 DTSTART:20261206T050000Z
-DTEND:20261206T210000Z
+DTEND:20261207T000000Z
 SUMMARY:Windows OK
 DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 31°F\; highe
  st predicted indoor RH 44%
@@ -17,39 +17,39 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Open the windows (Sun\, Dec 6\, 2026\, 12:00 AM EST – Sun\, D
- ec 6\, 2026\, 4:00 PM EST)
+ ec 6\, 2026\, 7:00 PM EST)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:openwindow-40.7128--74.006-1796677200@openwindow
-DTSTAMP:20261206T132429Z
-DTSTART:20261207T210000Z
+UID:openwindow-40.7128--74.006-1796670000@openwindow
+DTSTAMP:20261206T215001Z
+DTSTART:20261207T190000Z
 DTEND:20261208T010000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 30°F\; highe
- st predicted indoor RH 39%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 32°F\; highe
+ st predicted indoor RH 45%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Open the windows (Mon\, Dec 7\, 2026\, 4:00 PM EST – Mon\, De
+DESCRIPTION:Open the windows (Mon\, Dec 7\, 2026\, 2:00 PM EST – Mon\, De
  c 7\, 2026\, 8:00 PM EST)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:openwindow-40.7128--74.006-1796709600@openwindow
-DTSTAMP:20261206T132429Z
-DTSTART:20261208T060000Z
+UID:openwindow-40.7128--74.006-1796742000@openwindow
+DTSTAMP:20261206T215001Z
+DTSTART:20261208T150000Z
 DTEND:20261209T050000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 23°F\; highe
- st predicted indoor RH 28%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 24°F\; highe
+ st predicted indoor RH 33%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Open the windows (Tue\, Dec 8\, 2026\, 1:00 AM EST – Wed\, De
- c 9\, 2026\, 12:00 AM EST)
+DESCRIPTION:Open the windows (Tue\, Dec 8\, 2026\, 10:00 AM EST – Wed\, D
+ ec 9\, 2026\, 12:00 AM EST)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
