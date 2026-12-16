@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T16:45:35.000Z",
-  "lastRunDate": "2026-12-15",
+  "generatedAt": "2026-12-16T08:01:31.000Z",
+  "lastRunDate": "2026-12-16",
   "location": {
     "lat": 40.7128,
     "lon": -74.006,
@@ -12,16 +12,15 @@
     "openNow": false,
     "reasons": [
       "DEW_TOO_HIGH",
-      "RAIN_LIKELY",
-      "RAINING"
+      "RAIN_LIKELY"
     ],
     "currentWindow": null,
     "nextWindow": {
       "start": 1797429600,
-      "end": 1797454800,
-      "hours": 7,
-      "minDewC": 0.1,
-      "maxPredictedRH": 43.52547368504605
+      "end": 1797436800,
+      "hours": 2,
+      "minDewC": 2.7,
+      "maxPredictedRH": 42.621083192759464
     },
     "closesAt": null,
     "remainingSeconds": null
@@ -29,467 +28,220 @@
   "windows": [
     {
       "start": 1797429600,
-      "end": 1797454800,
-      "hours": 7,
-      "minDewC": 0.1,
-      "maxPredictedRH": 43.52547368504605
+      "end": 1797436800,
+      "hours": 2,
+      "minDewC": 2.7,
+      "maxPredictedRH": 42.621083192759464
+    },
+    {
+      "start": 1797444000,
+      "end": 1797451200,
+      "hours": 2,
+      "minDewC": 0.7,
+      "maxPredictedRH": 35.45325345648056
     },
     {
       "start": 1797523200,
-      "end": 1797570000,
-      "hours": 13,
-      "minDewC": -5.9,
-      "maxPredictedRH": 23.523828510401774
+      "end": 1797541200,
+      "hours": 5,
+      "minDewC": -0.1,
+      "maxPredictedRH": 32.28725150937277
+    },
+    {
+      "start": 1797577200,
+      "end": 1797656400,
+      "hours": 22,
+      "minDewC": -3,
+      "maxPredictedRH": 30.465941652613854
     }
   ],
   "hours": [
     {
-      "t": 1797350400,
-      "tempC": 16.6,
-      "dewPointC": 16.3,
-      "rh": 98,
-      "precipProb": 87,
-      "precipMm": 0.7,
-      "windKmh": 11.6,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAIN_LIKELY",
-        "RAINING"
-      ],
-      "predictedIndoorRH": 95.65113334501886
-    },
-    {
-      "t": 1797354000,
-      "tempC": 16.5,
-      "dewPointC": 16,
-      "rh": 97,
-      "precipProb": 71,
-      "precipMm": 0,
-      "windKmh": 11.5,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAIN_LIKELY"
-      ],
-      "predictedIndoorRH": 93.83881396078476
-    },
-    {
-      "t": 1797357600,
-      "tempC": 17,
-      "dewPointC": 16.3,
-      "rh": 96,
-      "precipProb": 34,
-      "precipMm": 0,
-      "windKmh": 15.9,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAIN_LIKELY"
-      ],
-      "predictedIndoorRH": 95.65113334501886
-    },
-    {
-      "t": 1797361200,
-      "tempC": 17.3,
-      "dewPointC": 16.5,
-      "rh": 95,
-      "precipProb": 38,
-      "precipMm": 0,
-      "windKmh": 13.7,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAIN_LIKELY"
-      ],
-      "predictedIndoorRH": 96.87637002943048
-    },
-    {
-      "t": 1797364800,
-      "tempC": 17.2,
-      "dewPointC": 16.5,
-      "rh": 96,
-      "precipProb": 23,
-      "precipMm": 0,
-      "windKmh": 7.6,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH"
-      ],
-      "predictedIndoorRH": 96.87637002943048
-    },
-    {
-      "t": 1797368400,
-      "tempC": 16.8,
-      "dewPointC": 16.4,
-      "rh": 97,
-      "precipProb": 27,
-      "precipMm": 0,
-      "windKmh": 5.5,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH"
-      ],
-      "predictedIndoorRH": 96.26203845892731
-    },
-    {
-      "t": 1797372000,
-      "tempC": 16.4,
-      "dewPointC": 15.7,
-      "rh": 96,
-      "precipProb": 21,
-      "precipMm": 0,
-      "windKmh": 6.9,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH"
-      ],
-      "predictedIndoorRH": 92.05674930630607
-    },
-    {
-      "t": 1797375600,
-      "tempC": 16,
-      "dewPointC": 15.9,
-      "rh": 99,
-      "precipProb": 24,
-      "precipMm": 28.8,
-      "windKmh": 9.4,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAINING"
-      ],
-      "predictedIndoorRH": 93.24145220532816
-    },
-    {
-      "t": 1797379200,
-      "tempC": 15.6,
-      "dewPointC": 15.3,
-      "rh": 98,
-      "precipProb": 29,
-      "precipMm": 0,
-      "windKmh": 4.4,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH"
-      ],
-      "predictedIndoorRH": 89.72698022064127
-    },
-    {
-      "t": 1797382800,
-      "tempC": 15.6,
-      "dewPointC": 14.9,
-      "rh": 96,
-      "precipProb": 75,
-      "precipMm": 0,
-      "windKmh": 7.3,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAIN_LIKELY"
-      ],
-      "predictedIndoorRH": 87.449220109464
-    },
-    {
-      "t": 1797386400,
-      "tempC": 13.9,
-      "dewPointC": 13.9,
-      "rh": 100,
-      "precipProb": 82,
-      "precipMm": 0,
-      "windKmh": 9.7,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAIN_LIKELY"
-      ],
-      "predictedIndoorRH": 81.97587223886198
-    },
-    {
-      "t": 1797390000,
-      "tempC": 14.1,
-      "dewPointC": 13.7,
-      "rh": 97,
-      "precipProb": 81,
-      "precipMm": 1.4,
-      "windKmh": 6.6,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAIN_LIKELY",
-        "RAINING"
-      ],
-      "predictedIndoorRH": 80.91812814182543
-    },
-    {
-      "t": 1797393600,
-      "tempC": 13.5,
-      "dewPointC": 12.7,
-      "rh": 95,
-      "precipProb": 69,
-      "precipMm": 0,
-      "windKmh": 15.4,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAIN_LIKELY"
-      ],
-      "predictedIndoorRH": 75.80754074677424
-    },
-    {
-      "t": 1797397200,
-      "tempC": 11.3,
-      "dewPointC": 10,
-      "rh": 92,
-      "precipProb": 67,
-      "precipMm": 0.4,
-      "windKmh": 25.6,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAIN_LIKELY",
-        "RAINING"
-      ],
-      "predictedIndoorRH": 63.40063000092414
-    },
-    {
-      "t": 1797400800,
-      "tempC": 10,
-      "dewPointC": 8.6,
-      "rh": 91,
-      "precipProb": 69,
-      "precipMm": 0,
-      "windKmh": 19.1,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAIN_LIKELY"
-      ],
-      "predictedIndoorRH": 57.702020988070004
-    },
-    {
-      "t": 1797404400,
-      "tempC": 9.2,
-      "dewPointC": 7.7,
-      "rh": 90,
-      "precipProb": 35,
-      "precipMm": 0.4,
-      "windKmh": 17.6,
-      "ok": false,
-      "reasons": [
-        "DEW_TOO_HIGH",
-        "RAIN_LIKELY",
-        "RAINING"
-      ],
-      "predictedIndoorRH": 54.281936565441235
-    },
-    {
       "t": 1797408000,
-      "tempC": 8.7,
-      "dewPointC": 7,
-      "rh": 89,
-      "precipProb": 42,
+      "tempC": 11.3,
+      "dewPointC": 10.5,
+      "rh": 95,
+      "precipProb": 33,
       "precipMm": 0,
-      "windKmh": 15.7,
+      "windKmh": 10.7,
       "ok": false,
       "reasons": [
         "DEW_TOO_HIGH",
         "RAIN_LIKELY"
       ],
-      "predictedIndoorRH": 51.74690678526307
+      "predictedIndoorRH": 65.55293717641389
     },
     {
       "t": 1797411600,
-      "tempC": 8.3,
-      "dewPointC": 6.6,
-      "rh": 89,
-      "precipProb": 22,
+      "tempC": 10.3,
+      "dewPointC": 9.2,
+      "rh": 93,
+      "precipProb": 18,
       "precipMm": 0,
-      "windKmh": 15.6,
+      "windKmh": 16.7,
       "ok": false,
       "reasons": [
         "DEW_TOO_HIGH"
       ],
-      "predictedIndoorRH": 50.34576999902791
+      "predictedIndoorRH": 60.086413896882085
     },
     {
       "t": 1797415200,
-      "tempC": 9.3,
-      "dewPointC": 7.9,
+      "tempC": 9.5,
+      "dewPointC": 8.1,
       "rh": 91,
-      "precipProb": 16,
+      "precipProb": 12,
       "precipMm": 0,
-      "windKmh": 8,
+      "windKmh": 15.5,
       "ok": false,
       "reasons": [
         "DEW_TOO_HIGH"
       ],
-      "predictedIndoorRH": 55.02608347991863
+      "predictedIndoorRH": 55.77922218386027
     },
     {
       "t": 1797418800,
-      "tempC": 9.3,
-      "dewPointC": 8.3,
-      "rh": 93,
-      "precipProb": 20,
-      "precipMm": 1.1,
-      "windKmh": 8.7,
+      "tempC": 7.8,
+      "dewPointC": 6,
+      "rh": 88,
+      "precipProb": 32,
+      "precipMm": 0,
+      "windKmh": 16.3,
       "ok": false,
       "reasons": [
         "DEW_TOO_HIGH",
-        "RAINING"
+        "RAIN_LIKELY"
       ],
-      "predictedIndoorRH": 56.541445785567866
+      "predictedIndoorRH": 48.30688933849665
     },
     {
       "t": 1797422400,
-      "tempC": 8.1,
-      "dewPointC": 5.7,
-      "rh": 85,
-      "precipProb": 21,
+      "tempC": 7.2,
+      "dewPointC": 5.2,
+      "rh": 87,
+      "precipProb": 19,
       "precipMm": 0,
-      "windKmh": 18.3,
+      "windKmh": 14.7,
       "ok": false,
       "reasons": [
         "DEW_TOO_HIGH"
       ],
-      "predictedIndoorRH": 47.31508605858069
+      "predictedIndoorRH": 45.70203230878918
     },
     {
       "t": 1797426000,
-      "tempC": 6.8,
-      "dewPointC": 5,
-      "rh": 88,
-      "precipProb": 7,
-      "precipMm": 0.4,
-      "windKmh": 19.3,
+      "tempC": 7.1,
+      "dewPointC": 5.4,
+      "rh": 89,
+      "precipProb": 9,
+      "precipMm": 0,
+      "windKmh": 19,
       "ok": false,
       "reasons": [
-        "DEW_TOO_HIGH",
-        "RAINING"
+        "DEW_TOO_HIGH"
       ],
-      "predictedIndoorRH": 45.0705501544623
+      "predictedIndoorRH": 46.341324002846584
     },
     {
       "t": 1797429600,
-      "tempC": 6.1,
-      "dewPointC": 4.5,
-      "rh": 89,
-      "precipProb": 15,
+      "tempC": 6.5,
+      "dewPointC": 4.2,
+      "rh": 85,
+      "precipProb": 5,
       "precipMm": 0,
-      "windKmh": 15.8,
+      "windKmh": 18.5,
       "ok": true,
       "reasons": [],
-      "predictedIndoorRH": 43.52547368504605
+      "predictedIndoorRH": 42.621083192759464
     },
     {
       "t": 1797433200,
-      "tempC": 5.9,
-      "dewPointC": 3.9,
-      "rh": 87,
-      "precipProb": 10,
+      "tempC": 5.4,
+      "dewPointC": 2.7,
+      "rh": 83,
+      "precipProb": 21,
       "precipMm": 0,
-      "windKmh": 16.2,
+      "windKmh": 22.1,
       "ok": true,
       "reasons": [],
-      "predictedIndoorRH": 41.733355295731776
+      "predictedIndoorRH": 38.34382116661869
     },
     {
       "t": 1797436800,
-      "tempC": 6,
-      "dewPointC": 3.5,
-      "rh": 84,
-      "precipProb": 6,
-      "precipMm": 0,
-      "windKmh": 17.9,
-      "ok": true,
-      "reasons": [],
-      "predictedIndoorRH": 40.57518012298724
+      "tempC": 4.2,
+      "dewPointC": 2.2,
+      "rh": 87,
+      "precipProb": 44,
+      "precipMm": 0.7,
+      "windKmh": 20.7,
+      "ok": false,
+      "reasons": [
+        "RAIN_LIKELY",
+        "RAINING"
+      ],
+      "predictedIndoorRH": 37.00503660743304
     },
     {
       "t": 1797440400,
-      "tempC": 6.8,
-      "dewPointC": 3.2,
-      "rh": 78,
-      "precipProb": 6,
-      "precipMm": 0,
-      "windKmh": 21.2,
-      "ok": true,
-      "reasons": [],
-      "predictedIndoorRH": 39.72530697005478
-    },
-    {
-      "t": 1797444000,
-      "tempC": 6,
+      "tempC": 4.1,
       "dewPointC": 2.3,
-      "rh": 77,
-      "precipProb": 7,
-      "precipMm": 0,
-      "windKmh": 22,
-      "ok": true,
-      "reasons": [],
+      "rh": 88,
+      "precipProb": 40,
+      "precipMm": 0.7,
+      "windKmh": 20.6,
+      "ok": false,
+      "reasons": [
+        "RAIN_LIKELY",
+        "RAINING"
+      ],
       "predictedIndoorRH": 37.26943264416401
     },
     {
-      "t": 1797447600,
-      "tempC": 4.9,
-      "dewPointC": 0.9,
-      "rh": 75,
-      "precipProb": 4,
+      "t": 1797444000,
+      "tempC": 4.2,
+      "dewPointC": 1.6,
+      "rh": 83,
+      "precipProb": 20,
       "precipMm": 0,
-      "windKmh": 23.6,
+      "windKmh": 20.9,
       "ok": true,
       "reasons": [],
-      "predictedIndoorRH": 33.715910291501125
+      "predictedIndoorRH": 35.45325345648056
+    },
+    {
+      "t": 1797447600,
+      "tempC": 4.6,
+      "dewPointC": 0.7,
+      "rh": 76,
+      "precipProb": 5,
+      "precipMm": 0,
+      "windKmh": 22.7,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 33.233588512857665
     },
     {
       "t": 1797451200,
-      "tempC": 4,
-      "dewPointC": 0.1,
-      "rh": 76,
+      "tempC": 3.7,
+      "dewPointC": 1.2,
+      "rh": 84,
       "precipProb": 3,
       "precipMm": 0,
-      "windKmh": 27.7,
-      "ok": true,
-      "reasons": [],
-      "predictedIndoorRH": 31.823102367200875
+      "windKmh": 29.7,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 34.45102525798899
     },
     {
       "t": 1797454800,
-      "tempC": 2.8,
-      "dewPointC": -1,
-      "rh": 76,
-      "precipProb": 8,
-      "precipMm": 0,
-      "windKmh": 26.3,
-      "ok": false,
-      "reasons": [
-        "TOO_COLD"
-      ],
-      "predictedIndoorRH": 29.374444541861934
-    },
-    {
-      "t": 1797458400,
       "tempC": 2.1,
-      "dewPointC": -1.9,
-      "rh": 75,
-      "precipProb": 3,
-      "precipMm": 0,
-      "windKmh": 25.6,
-      "ok": false,
-      "reasons": [
-        "TOO_COLD"
-      ],
-      "predictedIndoorRH": 27.496864929464753
-    },
-    {
-      "t": 1797462000,
-      "tempC": 1.3,
       "dewPointC": -2.8,
-      "rh": 74,
-      "precipProb": 3,
+      "rh": 70,
+      "precipProb": 2,
       "precipMm": 0,
-      "windKmh": 23.4,
+      "windKmh": 30.6,
       "ok": false,
       "reasons": [
         "TOO_COLD"
@@ -497,27 +249,27 @@
       "predictedIndoorRH": 25.72656266942719
     },
     {
-      "t": 1797465600,
-      "tempC": 0.8,
-      "dewPointC": -3.3,
-      "rh": 74,
+      "t": 1797458400,
+      "tempC": 1.5,
+      "dewPointC": -2.8,
+      "rh": 73,
       "precipProb": 2,
       "precipMm": 0,
-      "windKmh": 19.5,
+      "windKmh": 23.8,
       "ok": false,
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 24.787438968982556
+      "predictedIndoorRH": 25.72656266942719
     },
     {
-      "t": 1797469200,
-      "tempC": 0.8,
+      "t": 1797462000,
+      "tempC": 1.2,
       "dewPointC": -3.1,
-      "rh": 75,
-      "precipProb": 1,
+      "rh": 73,
+      "precipProb": 2,
       "precipMm": 0,
-      "windKmh": 18.2,
+      "windKmh": 24.6,
       "ok": false,
       "reasons": [
         "TOO_COLD"
@@ -525,69 +277,97 @@
       "predictedIndoorRH": 25.159370890499126
     },
     {
-      "t": 1797472800,
+      "t": 1797465600,
       "tempC": 0.9,
-      "dewPointC": -2.9,
-      "rh": 76,
-      "precipProb": 1,
+      "dewPointC": -3.2,
+      "rh": 74,
+      "precipProb": 2,
       "precipMm": 0,
-      "windKmh": 19.5,
+      "windKmh": 20.2,
       "ok": false,
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 25.536250089040852
+      "predictedIndoorRH": 24.972790053702482
+    },
+    {
+      "t": 1797469200,
+      "tempC": 0.8,
+      "dewPointC": -3.5,
+      "rh": 73,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 18.6,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 24.42039798829523
+    },
+    {
+      "t": 1797472800,
+      "tempC": 0.6,
+      "dewPointC": -3.8,
+      "rh": 72,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 20.3,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 23.878885110724664
     },
     {
       "t": 1797476400,
-      "tempC": 0.8,
-      "dewPointC": -2.4,
-      "rh": 79,
-      "precipProb": 1,
+      "tempC": 0.6,
+      "dewPointC": -3.7,
+      "rh": 73,
+      "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 17.1,
+      "windKmh": 19.7,
       "ok": false,
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 26.500466999565642
+      "predictedIndoorRH": 24.058192146915598
     },
     {
       "t": 1797480000,
-      "tempC": 0.9,
-      "dewPointC": -2.7,
-      "rh": 77,
+      "tempC": 0.5,
+      "dewPointC": -3.2,
+      "rh": 76,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 18.1,
+      "windKmh": 15.6,
       "ok": false,
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 25.918133439420316
+      "predictedIndoorRH": 24.972790053702482
     },
     {
       "t": 1797483600,
-      "tempC": 0.7,
-      "dewPointC": -2.5,
-      "rh": 79,
+      "tempC": 0.4,
+      "dewPointC": -3.2,
+      "rh": 77,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 14.5,
+      "windKmh": 14.3,
       "ok": false,
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 26.30507835902747
+      "predictedIndoorRH": 24.972790053702482
     },
     {
       "t": 1797487200,
-      "tempC": 0.6,
+      "tempC": 0.5,
       "dewPointC": -2.9,
-      "rh": 77,
+      "rh": 78,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 15.3,
+      "windKmh": 15.8,
       "ok": false,
       "reasons": [
         "TOO_COLD"
@@ -596,17 +376,17 @@
     },
     {
       "t": 1797490800,
-      "tempC": 0.6,
-      "dewPointC": -3,
-      "rh": 77,
+      "tempC": 0.4,
+      "dewPointC": -2.8,
+      "rh": 79,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 16.1,
+      "windKmh": 14.4,
       "ok": false,
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 25.347188538136205
+      "predictedIndoorRH": 25.72656266942719
     },
     {
       "t": 1797494400,
@@ -615,7 +395,7 @@
       "rh": 80,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 13.9,
+      "windKmh": 13,
       "ok": false,
       "reasons": [
         "TOO_COLD"
@@ -625,64 +405,78 @@
     {
       "t": 1797498000,
       "tempC": 0.2,
-      "dewPointC": -2.8,
-      "rh": 80,
+      "dewPointC": -2.5,
+      "rh": 82,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 14,
+      "windKmh": 12.3,
       "ok": false,
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 25.72656266942719
+      "predictedIndoorRH": 26.30507835902747
     },
     {
       "t": 1797501600,
-      "tempC": 0.8,
-      "dewPointC": -2.8,
-      "rh": 77,
+      "tempC": 0.2,
+      "dewPointC": -2.3,
+      "rh": 83,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 13.1,
+      "windKmh": 12.1,
       "ok": false,
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 25.72656266942719
+      "predictedIndoorRH": 26.697142811808728
     },
     {
       "t": 1797505200,
-      "tempC": 1.4,
-      "dewPointC": -3,
-      "rh": 74,
+      "tempC": 0.1,
+      "dewPointC": -2,
+      "rh": 86,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 12.8,
+      "windKmh": 10,
       "ok": false,
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 25.347188538136205
+      "predictedIndoorRH": 27.29496676768156
     },
     {
       "t": 1797508800,
-      "tempC": 2,
-      "dewPointC": -3.2,
-      "rh": 69,
+      "tempC": 0.1,
+      "dewPointC": -1.8,
+      "rh": 87,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 12.4,
+      "windKmh": 11,
       "ok": false,
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 24.972790053702482
+      "predictedIndoorRH": 27.70008726856117
     },
     {
       "t": 1797512400,
-      "tempC": 2.6,
-      "dewPointC": -3.8,
-      "rh": 63,
+      "tempC": 0.6,
+      "dewPointC": -1.1,
+      "rh": 88,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 11.4,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 29.160355583493725
+    },
+    {
+      "t": 1797516000,
+      "tempC": 2,
+      "dewPointC": 0.3,
+      "rh": 88,
       "precipProb": 0,
       "precipMm": 0,
       "windKmh": 11.6,
@@ -690,27 +484,129 @@
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 23.878885110724664
+      "predictedIndoorRH": 32.28725150937277
     },
     {
-      "t": 1797516000,
-      "tempC": 3.1,
-      "dewPointC": -4.1,
-      "rh": 59,
+      "t": 1797519600,
+      "tempC": 3.2,
+      "dewPointC": 0.6,
+      "rh": 83,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 9.8,
+      "windKmh": 10.7,
       "ok": false,
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 23.348065325839723
+      "predictedIndoorRH": 32.99472856936498
     },
     {
-      "t": 1797519600,
-      "tempC": 3.7,
-      "dewPointC": -4.5,
-      "rh": 55,
+      "t": 1797523200,
+      "tempC": 4.3,
+      "dewPointC": 0.1,
+      "rh": 74,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 9,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 31.823102367200875
+    },
+    {
+      "t": 1797526800,
+      "tempC": 4.7,
+      "dewPointC": -0.1,
+      "rh": 71,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 6.8,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 31.36487787012558
+    },
+    {
+      "t": 1797530400,
+      "tempC": 5,
+      "dewPointC": 0.2,
+      "rh": 71,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 7.1,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 32.05443224411979
+    },
+    {
+      "t": 1797534000,
+      "tempC": 5.1,
+      "dewPointC": 0.1,
+      "rh": 70,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 8,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 31.823102367200875
+    },
+    {
+      "t": 1797537600,
+      "tempC": 4.7,
+      "dewPointC": 0.3,
+      "rh": 73,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 9.8,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 32.28725150937277
+    },
+    {
+      "t": 1797541200,
+      "tempC": 3.8,
+      "dewPointC": 0.8,
+      "rh": 81,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 6.2,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 33.47397959827867
+    },
+    {
+      "t": 1797544800,
+      "tempC": 3,
+      "dewPointC": 0.4,
+      "rh": 83,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 7.6,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 32.5215684373553
+    },
+    {
+      "t": 1797548400,
+      "tempC": 2.2,
+      "dewPointC": -0.4,
+      "rh": 83,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 7.7,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 30.688506848995427
+    },
+    {
+      "t": 1797552000,
+      "tempC": 1.7,
+      "dewPointC": -1.2,
+      "rh": 81,
       "precipProb": 0,
       "precipMm": 0,
       "windKmh": 7.9,
@@ -718,382 +614,358 @@
       "reasons": [
         "TOO_COLD"
       ],
-      "predictedIndoorRH": 22.656622638418956
+      "predictedIndoorRH": 28.947651846699586
     },
     {
-      "t": 1797523200,
-      "tempC": 4.5,
-      "dewPointC": -5.1,
-      "rh": 50,
+      "t": 1797555600,
+      "tempC": 1.4,
+      "dewPointC": -1,
+      "rh": 84,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 8.4,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 29.374444541861934
+    },
+    {
+      "t": 1797559200,
+      "tempC": 1.3,
+      "dewPointC": -0.8,
+      "rh": 86,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 8.7,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 29.806809327797744
+    },
+    {
+      "t": 1797562800,
+      "tempC": 1,
+      "dewPointC": -1.6,
+      "rh": 83,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 7.6,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 28.11053453843903
+    },
+    {
+      "t": 1797566400,
+      "tempC": 2,
+      "dewPointC": -2.4,
+      "rh": 74,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 6,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 26.500466999565642
+    },
+    {
+      "t": 1797570000,
+      "tempC": 2.6,
+      "dewPointC": -1.6,
+      "rh": 75,
       "precipProb": 0,
       "precipMm": 0,
       "windKmh": 7.8,
-      "ok": true,
-      "reasons": [],
-      "predictedIndoorRH": 21.65355830729888
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 28.11053453843903
     },
     {
-      "t": 1797526800,
-      "tempC": 5.2,
-      "dewPointC": -5.8,
-      "rh": 45,
+      "t": 1797573600,
+      "tempC": 3.7,
+      "dewPointC": -1.4,
+      "rh": 71,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 7.7,
-      "ok": true,
-      "reasons": [],
-      "predictedIndoorRH": 20.533359139072925
+      "windKmh": 9,
+      "ok": false,
+      "reasons": [
+        "TOO_COLD"
+      ],
+      "predictedIndoorRH": 28.526369050500065
     },
     {
-      "t": 1797530400,
-      "tempC": 5.7,
-      "dewPointC": -5.9,
-      "rh": 43,
+      "t": 1797577200,
+      "tempC": 4.9,
+      "dewPointC": -1.6,
+      "rh": 63,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 11.5,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 28.11053453843903
+    },
+    {
+      "t": 1797580800,
+      "tempC": 5.1,
+      "dewPointC": -1.8,
+      "rh": 61,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 9.6,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 27.70008726856117
+    },
+    {
+      "t": 1797584400,
+      "tempC": 5.1,
+      "dewPointC": -1.3,
+      "rh": 63,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 9.2,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 28.736325575630765
+    },
+    {
+      "t": 1797588000,
+      "tempC": 5.1,
+      "dewPointC": -1.3,
+      "rh": 63,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 10.3,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 28.736325575630765
+    },
+    {
+      "t": 1797591600,
+      "tempC": 4.7,
+      "dewPointC": -1.1,
+      "rh": 66,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 9,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 29.160355583493725
+    },
+    {
+      "t": 1797595200,
+      "tempC": 4.5,
+      "dewPointC": -0.5,
+      "rh": 70,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 9.7,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 30.465941652613854
+    },
+    {
+      "t": 1797598800,
+      "tempC": 4.4,
+      "dewPointC": -0.6,
+      "rh": 70,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 9.8,
+      "windKmh": 8.9,
       "ok": true,
       "reasons": [],
-      "predictedIndoorRH": 20.377611368173703
+      "predictedIndoorRH": 30.244808977439476
     },
     {
-      "t": 1797534000,
-      "tempC": 6,
-      "dewPointC": -5.9,
-      "rh": 42,
+      "t": 1797602400,
+      "tempC": 4.7,
+      "dewPointC": -1.1,
+      "rh": 66,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 12,
+      "windKmh": 11.1,
       "ok": true,
       "reasons": [],
-      "predictedIndoorRH": 20.377611368173703
+      "predictedIndoorRH": 29.160355583493725
     },
     {
-      "t": 1797537600,
-      "tempC": 6.3,
-      "dewPointC": -5.4,
-      "rh": 43,
+      "t": 1797606000,
+      "tempC": 5.3,
+      "dewPointC": -1.8,
+      "rh": 60,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 13.1,
+      "windKmh": 12.7,
       "ok": true,
       "reasons": [],
-      "predictedIndoorRH": 21.166989054033703
+      "predictedIndoorRH": 27.70008726856117
     },
     {
-      "t": 1797541200,
-      "tempC": 6.4,
-      "dewPointC": -5.3,
-      "rh": 43,
+      "t": 1797609600,
+      "tempC": 6.2,
+      "dewPointC": -2.4,
+      "rh": 54,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 12.2,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 26.500466999565642
+    },
+    {
+      "t": 1797613200,
+      "tempC": 7.1,
+      "dewPointC": -2.3,
+      "rh": 51,
       "precipProb": 0,
       "precipMm": 0,
       "windKmh": 13.7,
       "ok": true,
       "reasons": [],
-      "predictedIndoorRH": 21.328087600107303
+      "predictedIndoorRH": 26.697142811808728
     },
     {
-      "t": 1797544800,
-      "tempC": 6.4,
-      "dewPointC": -5.6,
-      "rh": 42,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 11.8,
-      "ok": true,
-      "reasons": [],
-      "predictedIndoorRH": 20.848033832482457
-    },
-    {
-      "t": 1797548400,
-      "tempC": 6.3,
-      "dewPointC": -5.7,
-      "rh": 42,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 12.1,
-      "ok": true,
-      "reasons": [],
-      "predictedIndoorRH": 20.69016455185272
-    },
-    {
-      "t": 1797552000,
-      "tempC": 5.9,
-      "dewPointC": -5.8,
-      "rh": 43,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 16.2,
-      "ok": true,
-      "reasons": [],
-      "predictedIndoorRH": 20.533359139072925
-    },
-    {
-      "t": 1797555600,
-      "tempC": 5.2,
-      "dewPointC": -5.2,
-      "rh": 47,
-      "precipProb": 1,
-      "precipMm": 0,
-      "windKmh": 16.8,
-      "ok": true,
-      "reasons": [],
-      "predictedIndoorRH": 21.490275224568222
-    },
-    {
-      "t": 1797559200,
-      "tempC": 4.8,
-      "dewPointC": -5.5,
-      "rh": 47,
-      "precipProb": 1,
-      "precipMm": 0,
-      "windKmh": 13.6,
-      "ok": true,
-      "reasons": [],
-      "predictedIndoorRH": 21.006973237481155
-    },
-    {
-      "t": 1797562800,
-      "tempC": 4.6,
-      "dewPointC": -4.9,
+      "t": 1797616800,
+      "tempC": 7.8,
+      "dewPointC": -2,
       "rh": 50,
-      "precipProb": 1,
+      "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 10.2,
+      "windKmh": 18.1,
       "ok": true,
       "reasons": [],
-      "predictedIndoorRH": 21.98343652288383
+      "predictedIndoorRH": 27.29496676768156
     },
     {
-      "t": 1797566400,
-      "tempC": 4.5,
-      "dewPointC": -4,
-      "rh": 54,
-      "precipProb": 1,
+      "t": 1797620400,
+      "tempC": 7.9,
+      "dewPointC": -1.6,
+      "rh": 51,
+      "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 9.4,
+      "windKmh": 20.9,
       "ok": true,
       "reasons": [],
-      "predictedIndoorRH": 23.523828510401774
+      "predictedIndoorRH": 28.11053453843903
+    },
+    {
+      "t": 1797624000,
+      "tempC": 7.5,
+      "dewPointC": -1.5,
+      "rh": 53,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 23.8,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 28.31777458745295
+    },
+    {
+      "t": 1797627600,
+      "tempC": 6.8,
+      "dewPointC": -2.1,
+      "rh": 53,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 21.4,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 27.094385312264436
+    },
+    {
+      "t": 1797631200,
+      "tempC": 6.2,
+      "dewPointC": -2.2,
+      "rh": 55,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 21,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 26.895113127305304
+    },
+    {
+      "t": 1797634800,
+      "tempC": 5.9,
+      "dewPointC": -2.5,
+      "rh": 55,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 20.4,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 26.30507835902747
+    },
+    {
+      "t": 1797638400,
+      "tempC": 5.5,
+      "dewPointC": -2.6,
+      "rh": 56,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 18,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 26.110969593180442
+    },
+    {
+      "t": 1797642000,
+      "tempC": 5.3,
+      "dewPointC": -3,
+      "rh": 55,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 17.4,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 25.347188538136205
+    },
+    {
+      "t": 1797645600,
+      "tempC": 5.1,
+      "dewPointC": -2.7,
+      "rh": 57,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 17.9,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 25.918133439420316
+    },
+    {
+      "t": 1797649200,
+      "tempC": 4.6,
+      "dewPointC": -2.5,
+      "rh": 60,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 17.5,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 26.30507835902747
+    },
+    {
+      "t": 1797652800,
+      "tempC": 4.2,
+      "dewPointC": -2.2,
+      "rh": 63,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 16.5,
+      "ok": true,
+      "reasons": [],
+      "predictedIndoorRH": 26.895113127305304
     }
   ],
   "forecastHours": [
-    {
-      "t": 1797224400,
-      "tempC": 9,
-      "dewPointC": 2.4,
-      "rh": 63,
-      "precipProb": 1,
-      "precipMm": 0,
-      "windKmh": 4.1
-    },
-    {
-      "t": 1797228000,
-      "tempC": 9.1,
-      "dewPointC": 3.9,
-      "rh": 70,
-      "precipProb": 1,
-      "precipMm": 0,
-      "windKmh": 4.5
-    },
-    {
-      "t": 1797231600,
-      "tempC": 9.1,
-      "dewPointC": 6.7,
-      "rh": 85,
-      "precipProb": 2,
-      "precipMm": 0,
-      "windKmh": 2.7
-    },
-    {
-      "t": 1797235200,
-      "tempC": 9.3,
-      "dewPointC": 6.8,
-      "rh": 84,
-      "precipProb": 1,
-      "precipMm": 0,
-      "windKmh": 4.5
-    },
-    {
-      "t": 1797238800,
-      "tempC": 9.8,
-      "dewPointC": 7.3,
-      "rh": 84,
-      "precipProb": 1,
-      "precipMm": 0,
-      "windKmh": 4.7
-    },
-    {
-      "t": 1797242400,
-      "tempC": 10.9,
-      "dewPointC": 7.9,
-      "rh": 82,
-      "precipProb": 1,
-      "precipMm": 0,
-      "windKmh": 4.2
-    },
-    {
-      "t": 1797246000,
-      "tempC": 11.3,
-      "dewPointC": 9.2,
-      "rh": 87,
-      "precipProb": 2,
-      "precipMm": 0,
-      "windKmh": 3.1
-    },
-    {
-      "t": 1797249600,
-      "tempC": 11.4,
-      "dewPointC": 8.8,
-      "rh": 84,
-      "precipProb": 3,
-      "precipMm": 0,
-      "windKmh": 2.4
-    },
-    {
-      "t": 1797253200,
-      "tempC": 12,
-      "dewPointC": 9.6,
-      "rh": 85,
-      "precipProb": 3,
-      "precipMm": 0,
-      "windKmh": 8.9
-    },
-    {
-      "t": 1797256800,
-      "tempC": 15.4,
-      "dewPointC": 11.2,
-      "rh": 76,
-      "precipProb": 4,
-      "precipMm": 0,
-      "windKmh": 17.9
-    },
-    {
-      "t": 1797260400,
-      "tempC": 16.1,
-      "dewPointC": 12.3,
-      "rh": 78,
-      "precipProb": 5,
-      "precipMm": 0,
-      "windKmh": 12.9
-    },
-    {
-      "t": 1797264000,
-      "tempC": 16.7,
-      "dewPointC": 12.7,
-      "rh": 77,
-      "precipProb": 16,
-      "precipMm": 0,
-      "windKmh": 19.7
-    },
-    {
-      "t": 1797267600,
-      "tempC": 15.7,
-      "dewPointC": 12.2,
-      "rh": 80,
-      "precipProb": 44,
-      "precipMm": 0,
-      "windKmh": 17.7
-    },
-    {
-      "t": 1797271200,
-      "tempC": 14.9,
-      "dewPointC": 13.8,
-      "rh": 93,
-      "precipProb": 58,
-      "precipMm": 0.4,
-      "windKmh": 13.4
-    },
-    {
-      "t": 1797274800,
-      "tempC": 15.6,
-      "dewPointC": 12.7,
-      "rh": 83,
-      "precipProb": 68,
-      "precipMm": 0,
-      "windKmh": 20.3
-    },
-    {
-      "t": 1797278400,
-      "tempC": 15.2,
-      "dewPointC": 12.9,
-      "rh": 86,
-      "precipProb": 69,
-      "precipMm": 0.4,
-      "windKmh": 19.7
-    },
-    {
-      "t": 1797282000,
-      "tempC": 15,
-      "dewPointC": 12.8,
-      "rh": 87,
-      "precipProb": 86,
-      "precipMm": 0.4,
-      "windKmh": 12.4
-    },
-    {
-      "t": 1797285600,
-      "tempC": 15.1,
-      "dewPointC": 13.3,
-      "rh": 89,
-      "precipProb": 83,
-      "precipMm": 0,
-      "windKmh": 13.4
-    },
-    {
-      "t": 1797289200,
-      "tempC": 15.4,
-      "dewPointC": 13.1,
-      "rh": 86,
-      "precipProb": 92,
-      "precipMm": 6.5,
-      "windKmh": 22.7
-    },
-    {
-      "t": 1797292800,
-      "tempC": 15.4,
-      "dewPointC": 14.8,
-      "rh": 96,
-      "precipProb": 100,
-      "precipMm": 1.1,
-      "windKmh": 26.8
-    },
-    {
-      "t": 1797296400,
-      "tempC": 15.1,
-      "dewPointC": 14.4,
-      "rh": 96,
-      "precipProb": 95,
-      "precipMm": 2.9,
-      "windKmh": 21.8
-    },
-    {
-      "t": 1797300000,
-      "tempC": 15.6,
-      "dewPointC": 14.3,
-      "rh": 92,
-      "precipProb": 97,
-      "precipMm": 12.6,
-      "windKmh": 40.8
-    },
-    {
-      "t": 1797303600,
-      "tempC": 16,
-      "dewPointC": 14.9,
-      "rh": 93,
-      "precipProb": 84,
-      "precipMm": 6.1,
-      "windKmh": 30.1
-    },
-    {
-      "t": 1797307200,
-      "tempC": 17,
-      "dewPointC": 15.5,
-      "rh": 91,
-      "precipProb": 49,
-      "precipMm": 0,
-      "windKmh": 22
-    },
     {
       "t": 1797310800,
       "tempC": 17,
@@ -1195,363 +1067,363 @@
     },
     {
       "t": 1797350400,
-      "tempC": 16.6,
-      "dewPointC": 16.3,
-      "rh": 98,
+      "tempC": 16.2,
+      "dewPointC": 16.2,
+      "rh": 100,
       "precipProb": 87,
       "precipMm": 0.7,
-      "windKmh": 11.6
+      "windKmh": 6.7
     },
     {
       "t": 1797354000,
-      "tempC": 16.5,
-      "dewPointC": 16,
-      "rh": 97,
-      "precipProb": 71,
+      "tempC": 16.6,
+      "dewPointC": 15.7,
+      "rh": 94,
+      "precipProb": 67,
       "precipMm": 0,
-      "windKmh": 11.5
+      "windKmh": 9.2
     },
     {
       "t": 1797357600,
-      "tempC": 17,
-      "dewPointC": 16.3,
-      "rh": 96,
-      "precipProb": 34,
+      "tempC": 16.4,
+      "dewPointC": 15.9,
+      "rh": 97,
+      "precipProb": 31,
       "precipMm": 0,
-      "windKmh": 15.9
+      "windKmh": 11.2
     },
     {
       "t": 1797361200,
-      "tempC": 17.3,
-      "dewPointC": 16.5,
-      "rh": 95,
-      "precipProb": 38,
+      "tempC": 16.5,
+      "dewPointC": 15.5,
+      "rh": 94,
+      "precipProb": 16,
       "precipMm": 0,
-      "windKmh": 13.7
+      "windKmh": 12
     },
     {
       "t": 1797364800,
-      "tempC": 17.2,
-      "dewPointC": 16.5,
-      "rh": 96,
-      "precipProb": 23,
-      "precipMm": 0,
-      "windKmh": 7.6
+      "tempC": 16.4,
+      "dewPointC": 14.9,
+      "rh": 91,
+      "precipProb": 20,
+      "precipMm": 2.2,
+      "windKmh": 11.5
     },
     {
       "t": 1797368400,
-      "tempC": 16.8,
-      "dewPointC": 16.4,
-      "rh": 97,
-      "precipProb": 27,
+      "tempC": 16.1,
+      "dewPointC": 15.3,
+      "rh": 95,
+      "precipProb": 24,
       "precipMm": 0,
-      "windKmh": 5.5
+      "windKmh": 9.5
     },
     {
       "t": 1797372000,
-      "tempC": 16.4,
-      "dewPointC": 15.7,
-      "rh": 96,
-      "precipProb": 21,
+      "tempC": 15.6,
+      "dewPointC": 14.7,
+      "rh": 94,
+      "precipProb": 29,
       "precipMm": 0,
-      "windKmh": 6.9
+      "windKmh": 8.4
     },
     {
       "t": 1797375600,
-      "tempC": 16,
-      "dewPointC": 15.9,
-      "rh": 99,
-      "precipProb": 24,
-      "precipMm": 28.8,
-      "windKmh": 9.4
+      "tempC": 14.6,
+      "dewPointC": 13.3,
+      "rh": 92,
+      "precipProb": 31,
+      "precipMm": 0,
+      "windKmh": 4.5
     },
     {
       "t": 1797379200,
-      "tempC": 15.6,
-      "dewPointC": 15.3,
-      "rh": 98,
-      "precipProb": 29,
+      "tempC": 13.8,
+      "dewPointC": 13,
+      "rh": 95,
+      "precipProb": 40,
+      "precipMm": 0,
+      "windKmh": 5.4
+    },
+    {
+      "t": 1797382800,
+      "tempC": 13.9,
+      "dewPointC": 12.9,
+      "rh": 94,
+      "precipProb": 55,
+      "precipMm": 0,
+      "windKmh": 3.1
+    },
+    {
+      "t": 1797386400,
+      "tempC": 13.1,
+      "dewPointC": 12.7,
+      "rh": 97,
+      "precipProb": 58,
+      "precipMm": 0.7,
+      "windKmh": 12.7
+    },
+    {
+      "t": 1797390000,
+      "tempC": 12.1,
+      "dewPointC": 10.8,
+      "rh": 92,
+      "precipProb": 80,
+      "precipMm": 0,
+      "windKmh": 14.7
+    },
+    {
+      "t": 1797393600,
+      "tempC": 12,
+      "dewPointC": 10.6,
+      "rh": 91,
+      "precipProb": 38,
+      "precipMm": 0,
+      "windKmh": 6.7
+    },
+    {
+      "t": 1797397200,
+      "tempC": 11.6,
+      "dewPointC": 10.5,
+      "rh": 93,
+      "precipProb": 60,
+      "precipMm": 2.5,
+      "windKmh": 9.4
+    },
+    {
+      "t": 1797400800,
+      "tempC": 11.4,
+      "dewPointC": 10.7,
+      "rh": 95,
+      "precipProb": 88,
       "precipMm": 0,
       "windKmh": 4.4
     },
     {
-      "t": 1797382800,
-      "tempC": 15.6,
-      "dewPointC": 14.9,
-      "rh": 96,
-      "precipProb": 75,
-      "precipMm": 0,
-      "windKmh": 7.3
-    },
-    {
-      "t": 1797386400,
-      "tempC": 13.9,
-      "dewPointC": 13.9,
-      "rh": 100,
-      "precipProb": 82,
-      "precipMm": 0,
-      "windKmh": 9.7
-    },
-    {
-      "t": 1797390000,
-      "tempC": 14.1,
-      "dewPointC": 13.7,
-      "rh": 97,
-      "precipProb": 81,
-      "precipMm": 1.4,
-      "windKmh": 6.6
-    },
-    {
-      "t": 1797393600,
-      "tempC": 13.5,
-      "dewPointC": 12.7,
-      "rh": 95,
-      "precipProb": 69,
-      "precipMm": 0,
-      "windKmh": 15.4
-    },
-    {
-      "t": 1797397200,
-      "tempC": 11.3,
-      "dewPointC": 10,
-      "rh": 92,
-      "precipProb": 67,
-      "precipMm": 0.4,
-      "windKmh": 25.6
-    },
-    {
-      "t": 1797400800,
-      "tempC": 10,
-      "dewPointC": 8.6,
-      "rh": 91,
-      "precipProb": 69,
-      "precipMm": 0,
-      "windKmh": 19.1
-    },
-    {
       "t": 1797404400,
-      "tempC": 9.2,
-      "dewPointC": 7.7,
-      "rh": 90,
-      "precipProb": 35,
+      "tempC": 11.2,
+      "dewPointC": 10.6,
+      "rh": 96,
+      "precipProb": 76,
       "precipMm": 0.4,
-      "windKmh": 17.6
+      "windKmh": 0.5
     },
     {
       "t": 1797408000,
-      "tempC": 8.7,
-      "dewPointC": 7,
-      "rh": 89,
-      "precipProb": 42,
+      "tempC": 11.3,
+      "dewPointC": 10.5,
+      "rh": 95,
+      "precipProb": 33,
       "precipMm": 0,
-      "windKmh": 15.7
+      "windKmh": 10.7
     },
     {
       "t": 1797411600,
-      "tempC": 8.3,
-      "dewPointC": 6.6,
-      "rh": 89,
-      "precipProb": 22,
+      "tempC": 10.3,
+      "dewPointC": 9.2,
+      "rh": 93,
+      "precipProb": 18,
       "precipMm": 0,
-      "windKmh": 15.6
+      "windKmh": 16.7
     },
     {
       "t": 1797415200,
-      "tempC": 9.3,
-      "dewPointC": 7.9,
+      "tempC": 9.5,
+      "dewPointC": 8.1,
       "rh": 91,
-      "precipProb": 16,
+      "precipProb": 12,
       "precipMm": 0,
-      "windKmh": 8
+      "windKmh": 15.5
     },
     {
       "t": 1797418800,
-      "tempC": 9.3,
-      "dewPointC": 8.3,
-      "rh": 93,
-      "precipProb": 20,
-      "precipMm": 1.1,
-      "windKmh": 8.7
+      "tempC": 7.8,
+      "dewPointC": 6,
+      "rh": 88,
+      "precipProb": 32,
+      "precipMm": 0,
+      "windKmh": 16.3
     },
     {
       "t": 1797422400,
-      "tempC": 8.1,
-      "dewPointC": 5.7,
-      "rh": 85,
-      "precipProb": 21,
+      "tempC": 7.2,
+      "dewPointC": 5.2,
+      "rh": 87,
+      "precipProb": 19,
       "precipMm": 0,
-      "windKmh": 18.3
+      "windKmh": 14.7
     },
     {
       "t": 1797426000,
-      "tempC": 6.8,
-      "dewPointC": 5,
-      "rh": 88,
-      "precipProb": 7,
-      "precipMm": 0.4,
-      "windKmh": 19.3
+      "tempC": 7.1,
+      "dewPointC": 5.4,
+      "rh": 89,
+      "precipProb": 9,
+      "precipMm": 0,
+      "windKmh": 19
     },
     {
       "t": 1797429600,
-      "tempC": 6.1,
-      "dewPointC": 4.5,
-      "rh": 89,
-      "precipProb": 15,
+      "tempC": 6.5,
+      "dewPointC": 4.2,
+      "rh": 85,
+      "precipProb": 5,
       "precipMm": 0,
-      "windKmh": 15.8
+      "windKmh": 18.5
     },
     {
       "t": 1797433200,
-      "tempC": 5.9,
-      "dewPointC": 3.9,
-      "rh": 87,
-      "precipProb": 10,
+      "tempC": 5.4,
+      "dewPointC": 2.7,
+      "rh": 83,
+      "precipProb": 21,
       "precipMm": 0,
-      "windKmh": 16.2
+      "windKmh": 22.1
     },
     {
       "t": 1797436800,
-      "tempC": 6,
-      "dewPointC": 3.5,
-      "rh": 84,
-      "precipProb": 6,
-      "precipMm": 0,
-      "windKmh": 17.9
+      "tempC": 4.2,
+      "dewPointC": 2.2,
+      "rh": 87,
+      "precipProb": 44,
+      "precipMm": 0.7,
+      "windKmh": 20.7
     },
     {
       "t": 1797440400,
-      "tempC": 6.8,
-      "dewPointC": 3.2,
-      "rh": 78,
-      "precipProb": 6,
-      "precipMm": 0,
-      "windKmh": 21.2
+      "tempC": 4.1,
+      "dewPointC": 2.3,
+      "rh": 88,
+      "precipProb": 40,
+      "precipMm": 0.7,
+      "windKmh": 20.6
     },
     {
       "t": 1797444000,
-      "tempC": 6,
-      "dewPointC": 2.3,
-      "rh": 77,
-      "precipProb": 7,
+      "tempC": 4.2,
+      "dewPointC": 1.6,
+      "rh": 83,
+      "precipProb": 20,
       "precipMm": 0,
-      "windKmh": 22
+      "windKmh": 20.9
     },
     {
       "t": 1797447600,
-      "tempC": 4.9,
-      "dewPointC": 0.9,
-      "rh": 75,
-      "precipProb": 4,
+      "tempC": 4.6,
+      "dewPointC": 0.7,
+      "rh": 76,
+      "precipProb": 5,
       "precipMm": 0,
-      "windKmh": 23.6
+      "windKmh": 22.7
     },
     {
       "t": 1797451200,
-      "tempC": 4,
-      "dewPointC": 0.1,
-      "rh": 76,
+      "tempC": 3.7,
+      "dewPointC": 1.2,
+      "rh": 84,
       "precipProb": 3,
       "precipMm": 0,
-      "windKmh": 27.7
+      "windKmh": 29.7
     },
     {
       "t": 1797454800,
-      "tempC": 2.8,
-      "dewPointC": -1,
-      "rh": 76,
-      "precipProb": 8,
+      "tempC": 2.1,
+      "dewPointC": -2.8,
+      "rh": 70,
+      "precipProb": 2,
       "precipMm": 0,
-      "windKmh": 26.3
+      "windKmh": 30.6
     },
     {
       "t": 1797458400,
-      "tempC": 2.1,
-      "dewPointC": -1.9,
-      "rh": 75,
-      "precipProb": 3,
+      "tempC": 1.5,
+      "dewPointC": -2.8,
+      "rh": 73,
+      "precipProb": 2,
       "precipMm": 0,
-      "windKmh": 25.6
+      "windKmh": 23.8
     },
     {
       "t": 1797462000,
-      "tempC": 1.3,
-      "dewPointC": -2.8,
-      "rh": 74,
-      "precipProb": 3,
+      "tempC": 1.2,
+      "dewPointC": -3.1,
+      "rh": 73,
+      "precipProb": 2,
       "precipMm": 0,
-      "windKmh": 23.4
+      "windKmh": 24.6
     },
     {
       "t": 1797465600,
-      "tempC": 0.8,
-      "dewPointC": -3.3,
+      "tempC": 0.9,
+      "dewPointC": -3.2,
       "rh": 74,
       "precipProb": 2,
       "precipMm": 0,
-      "windKmh": 19.5
+      "windKmh": 20.2
     },
     {
       "t": 1797469200,
       "tempC": 0.8,
-      "dewPointC": -3.1,
-      "rh": 75,
+      "dewPointC": -3.5,
+      "rh": 73,
       "precipProb": 1,
       "precipMm": 0,
-      "windKmh": 18.2
+      "windKmh": 18.6
     },
     {
       "t": 1797472800,
-      "tempC": 0.9,
-      "dewPointC": -2.9,
-      "rh": 76,
+      "tempC": 0.6,
+      "dewPointC": -3.8,
+      "rh": 72,
       "precipProb": 1,
       "precipMm": 0,
-      "windKmh": 19.5
+      "windKmh": 20.3
     },
     {
       "t": 1797476400,
-      "tempC": 0.8,
-      "dewPointC": -2.4,
-      "rh": 79,
-      "precipProb": 1,
+      "tempC": 0.6,
+      "dewPointC": -3.7,
+      "rh": 73,
+      "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 17.1
+      "windKmh": 19.7
     },
     {
       "t": 1797480000,
-      "tempC": 0.9,
-      "dewPointC": -2.7,
-      "rh": 77,
+      "tempC": 0.5,
+      "dewPointC": -3.2,
+      "rh": 76,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 18.1
+      "windKmh": 15.6
     },
     {
       "t": 1797483600,
-      "tempC": 0.7,
-      "dewPointC": -2.5,
-      "rh": 79,
+      "tempC": 0.4,
+      "dewPointC": -3.2,
+      "rh": 77,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 14.5
+      "windKmh": 14.3
     },
     {
       "t": 1797487200,
-      "tempC": 0.6,
+      "tempC": 0.5,
       "dewPointC": -2.9,
-      "rh": 77,
+      "rh": 78,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 15.3
+      "windKmh": 15.8
     },
     {
       "t": 1797490800,
-      "tempC": 0.6,
-      "dewPointC": -3,
-      "rh": 77,
+      "tempC": 0.4,
+      "dewPointC": -2.8,
+      "rh": 79,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 16.1
+      "windKmh": 14.4
     },
     {
       "t": 1797494400,
@@ -1560,187 +1432,403 @@
       "rh": 80,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 13.9
+      "windKmh": 13
     },
     {
       "t": 1797498000,
       "tempC": 0.2,
-      "dewPointC": -2.8,
-      "rh": 80,
+      "dewPointC": -2.5,
+      "rh": 82,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 14
+      "windKmh": 12.3
     },
     {
       "t": 1797501600,
-      "tempC": 0.8,
-      "dewPointC": -2.8,
-      "rh": 77,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 13.1
-    },
-    {
-      "t": 1797505200,
-      "tempC": 1.4,
-      "dewPointC": -3,
-      "rh": 74,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 12.8
-    },
-    {
-      "t": 1797508800,
-      "tempC": 2,
-      "dewPointC": -3.2,
-      "rh": 69,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 12.4
-    },
-    {
-      "t": 1797512400,
-      "tempC": 2.6,
-      "dewPointC": -3.8,
-      "rh": 63,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 11.6
-    },
-    {
-      "t": 1797516000,
-      "tempC": 3.1,
-      "dewPointC": -4.1,
-      "rh": 59,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 9.8
-    },
-    {
-      "t": 1797519600,
-      "tempC": 3.7,
-      "dewPointC": -4.5,
-      "rh": 55,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 7.9
-    },
-    {
-      "t": 1797523200,
-      "tempC": 4.5,
-      "dewPointC": -5.1,
-      "rh": 50,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 7.8
-    },
-    {
-      "t": 1797526800,
-      "tempC": 5.2,
-      "dewPointC": -5.8,
-      "rh": 45,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 7.7
-    },
-    {
-      "t": 1797530400,
-      "tempC": 5.7,
-      "dewPointC": -5.9,
-      "rh": 43,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 9.8
-    },
-    {
-      "t": 1797534000,
-      "tempC": 6,
-      "dewPointC": -5.9,
-      "rh": 42,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 12
-    },
-    {
-      "t": 1797537600,
-      "tempC": 6.3,
-      "dewPointC": -5.4,
-      "rh": 43,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 13.1
-    },
-    {
-      "t": 1797541200,
-      "tempC": 6.4,
-      "dewPointC": -5.3,
-      "rh": 43,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 13.7
-    },
-    {
-      "t": 1797544800,
-      "tempC": 6.4,
-      "dewPointC": -5.6,
-      "rh": 42,
-      "precipProb": 0,
-      "precipMm": 0,
-      "windKmh": 11.8
-    },
-    {
-      "t": 1797548400,
-      "tempC": 6.3,
-      "dewPointC": -5.7,
-      "rh": 42,
+      "tempC": 0.2,
+      "dewPointC": -2.3,
+      "rh": 83,
       "precipProb": 0,
       "precipMm": 0,
       "windKmh": 12.1
     },
     {
-      "t": 1797552000,
-      "tempC": 5.9,
-      "dewPointC": -5.8,
-      "rh": 43,
+      "t": 1797505200,
+      "tempC": 0.1,
+      "dewPointC": -2,
+      "rh": 86,
       "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 16.2
+      "windKmh": 10
+    },
+    {
+      "t": 1797508800,
+      "tempC": 0.1,
+      "dewPointC": -1.8,
+      "rh": 87,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 11
+    },
+    {
+      "t": 1797512400,
+      "tempC": 0.6,
+      "dewPointC": -1.1,
+      "rh": 88,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 11.4
+    },
+    {
+      "t": 1797516000,
+      "tempC": 2,
+      "dewPointC": 0.3,
+      "rh": 88,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 11.6
+    },
+    {
+      "t": 1797519600,
+      "tempC": 3.2,
+      "dewPointC": 0.6,
+      "rh": 83,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 10.7
+    },
+    {
+      "t": 1797523200,
+      "tempC": 4.3,
+      "dewPointC": 0.1,
+      "rh": 74,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 9
+    },
+    {
+      "t": 1797526800,
+      "tempC": 4.7,
+      "dewPointC": -0.1,
+      "rh": 71,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 6.8
+    },
+    {
+      "t": 1797530400,
+      "tempC": 5,
+      "dewPointC": 0.2,
+      "rh": 71,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 7.1
+    },
+    {
+      "t": 1797534000,
+      "tempC": 5.1,
+      "dewPointC": 0.1,
+      "rh": 70,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 8
+    },
+    {
+      "t": 1797537600,
+      "tempC": 4.7,
+      "dewPointC": 0.3,
+      "rh": 73,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 9.8
+    },
+    {
+      "t": 1797541200,
+      "tempC": 3.8,
+      "dewPointC": 0.8,
+      "rh": 81,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 6.2
+    },
+    {
+      "t": 1797544800,
+      "tempC": 3,
+      "dewPointC": 0.4,
+      "rh": 83,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 7.6
+    },
+    {
+      "t": 1797548400,
+      "tempC": 2.2,
+      "dewPointC": -0.4,
+      "rh": 83,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 7.7
+    },
+    {
+      "t": 1797552000,
+      "tempC": 1.7,
+      "dewPointC": -1.2,
+      "rh": 81,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 7.9
     },
     {
       "t": 1797555600,
-      "tempC": 5.2,
-      "dewPointC": -5.2,
-      "rh": 47,
-      "precipProb": 1,
+      "tempC": 1.4,
+      "dewPointC": -1,
+      "rh": 84,
+      "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 16.8
+      "windKmh": 8.4
     },
     {
       "t": 1797559200,
-      "tempC": 4.8,
-      "dewPointC": -5.5,
-      "rh": 47,
-      "precipProb": 1,
+      "tempC": 1.3,
+      "dewPointC": -0.8,
+      "rh": 86,
+      "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 13.6
+      "windKmh": 8.7
     },
     {
       "t": 1797562800,
-      "tempC": 4.6,
-      "dewPointC": -4.9,
-      "rh": 50,
-      "precipProb": 1,
+      "tempC": 1,
+      "dewPointC": -1.6,
+      "rh": 83,
+      "precipProb": 0,
       "precipMm": 0,
-      "windKmh": 10.2
+      "windKmh": 7.6
     },
     {
       "t": 1797566400,
-      "tempC": 4.5,
-      "dewPointC": -4,
-      "rh": 54,
+      "tempC": 2,
+      "dewPointC": -2.4,
+      "rh": 74,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 6
+    },
+    {
+      "t": 1797570000,
+      "tempC": 2.6,
+      "dewPointC": -1.6,
+      "rh": 75,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 7.8
+    },
+    {
+      "t": 1797573600,
+      "tempC": 3.7,
+      "dewPointC": -1.4,
+      "rh": 71,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 9
+    },
+    {
+      "t": 1797577200,
+      "tempC": 4.9,
+      "dewPointC": -1.6,
+      "rh": 63,
       "precipProb": 1,
       "precipMm": 0,
-      "windKmh": 9.4
+      "windKmh": 11.5
+    },
+    {
+      "t": 1797580800,
+      "tempC": 5.1,
+      "dewPointC": -1.8,
+      "rh": 61,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 9.6
+    },
+    {
+      "t": 1797584400,
+      "tempC": 5.1,
+      "dewPointC": -1.3,
+      "rh": 63,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 9.2
+    },
+    {
+      "t": 1797588000,
+      "tempC": 5.1,
+      "dewPointC": -1.3,
+      "rh": 63,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 10.3
+    },
+    {
+      "t": 1797591600,
+      "tempC": 4.7,
+      "dewPointC": -1.1,
+      "rh": 66,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 9
+    },
+    {
+      "t": 1797595200,
+      "tempC": 4.5,
+      "dewPointC": -0.5,
+      "rh": 70,
+      "precipProb": 1,
+      "precipMm": 0,
+      "windKmh": 9.7
+    },
+    {
+      "t": 1797598800,
+      "tempC": 4.4,
+      "dewPointC": -0.6,
+      "rh": 70,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 8.9
+    },
+    {
+      "t": 1797602400,
+      "tempC": 4.7,
+      "dewPointC": -1.1,
+      "rh": 66,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 11.1
+    },
+    {
+      "t": 1797606000,
+      "tempC": 5.3,
+      "dewPointC": -1.8,
+      "rh": 60,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 12.7
+    },
+    {
+      "t": 1797609600,
+      "tempC": 6.2,
+      "dewPointC": -2.4,
+      "rh": 54,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 12.2
+    },
+    {
+      "t": 1797613200,
+      "tempC": 7.1,
+      "dewPointC": -2.3,
+      "rh": 51,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 13.7
+    },
+    {
+      "t": 1797616800,
+      "tempC": 7.8,
+      "dewPointC": -2,
+      "rh": 50,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 18.1
+    },
+    {
+      "t": 1797620400,
+      "tempC": 7.9,
+      "dewPointC": -1.6,
+      "rh": 51,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 20.9
+    },
+    {
+      "t": 1797624000,
+      "tempC": 7.5,
+      "dewPointC": -1.5,
+      "rh": 53,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 23.8
+    },
+    {
+      "t": 1797627600,
+      "tempC": 6.8,
+      "dewPointC": -2.1,
+      "rh": 53,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 21.4
+    },
+    {
+      "t": 1797631200,
+      "tempC": 6.2,
+      "dewPointC": -2.2,
+      "rh": 55,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 21
+    },
+    {
+      "t": 1797634800,
+      "tempC": 5.9,
+      "dewPointC": -2.5,
+      "rh": 55,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 20.4
+    },
+    {
+      "t": 1797638400,
+      "tempC": 5.5,
+      "dewPointC": -2.6,
+      "rh": 56,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 18
+    },
+    {
+      "t": 1797642000,
+      "tempC": 5.3,
+      "dewPointC": -3,
+      "rh": 55,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 17.4
+    },
+    {
+      "t": 1797645600,
+      "tempC": 5.1,
+      "dewPointC": -2.7,
+      "rh": 57,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 17.9
+    },
+    {
+      "t": 1797649200,
+      "tempC": 4.6,
+      "dewPointC": -2.5,
+      "rh": 60,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 17.5
+    },
+    {
+      "t": 1797652800,
+      "tempC": 4.2,
+      "dewPointC": -2.2,
+      "rh": 63,
+      "precipProb": 0,
+      "precipMm": 0,
+      "windKmh": 16.5
     }
   ]
 }
