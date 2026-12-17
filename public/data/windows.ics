@@ -6,34 +6,34 @@ X-WR-CALNAME:Luften Window
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:openwindow-40.7128--74.006-1797523200@openwindow
-DTSTAMP:20261216T185509Z
+DTSTAMP:20261217T005525Z
 DTSTART:20261217T160000Z
-DTEND:20261217T220000Z
+DTEND:20261217T210000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 31°F\; highe
- st predicted indoor RH 33%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 32°F\; highe
+ st predicted indoor RH 34%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Open the windows (Thu\, Dec 17\, 2026\, 11:00 AM EST – Thu\, 
- Dec 17\, 2026\, 5:00 PM EST)
+ Dec 17\, 2026\, 4:00 PM EST)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:openwindow-40.7128--74.006-1797598800@openwindow
-DTSTAMP:20261216T185509Z
-DTSTART:20261218T130000Z
-DTEND:20261219T040000Z
+UID:openwindow-40.7128--74.006-1797609600@openwindow
+DTSTAMP:20261217T005525Z
+DTSTART:20261218T160000Z
+DTEND:20261219T050000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 25°F\; highe
- st predicted indoor RH 28%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 26°F\; highe
+ st predicted indoor RH 33%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Open the windows (Fri\, Dec 18\, 2026\, 8:00 AM EST – Fri\, D
- ec 18\, 2026\, 11:00 PM EST)
+DESCRIPTION:Open the windows (Fri\, Dec 18\, 2026\, 11:00 AM EST – Sat\, 
+ Dec 19\, 2026\, 12:00 AM EST)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
