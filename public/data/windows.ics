@@ -6,11 +6,11 @@ X-WR-CALNAME:Luften Window
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:openwindow-40.7128--74.006-1797609600@openwindow
-DTSTAMP:20261218T051501Z
+DTSTAMP:20261218T111935Z
 DTSTART:20261218T160000Z
 DTEND:20261219T000000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 32°F\; highe
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 30°F\; highe
  st predicted indoor RH 35%
 LOCATION:New York (example)
 BEGIN:VALARM
@@ -22,12 +22,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:openwindow-40.7128--74.006-1797782400@openwindow
-DTSTAMP:20261218T051501Z
+DTSTAMP:20261218T111935Z
 DTSTART:20261220T160000Z
 DTEND:20261221T050000Z
 SUMMARY:Windows OK
 DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 24°F\; highe
- st predicted indoor RH 30%
+ st predicted indoor RH 27%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
