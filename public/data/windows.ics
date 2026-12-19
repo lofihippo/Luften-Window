@@ -5,28 +5,28 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Luften Window
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:openwindow-40.7128--74.006-1797699600@openwindow
-DTSTAMP:20261219T120105Z
-DTSTART:20261219T170000Z
+UID:openwindow-40.7128--74.006-1797703200@openwindow
+DTSTAMP:20261219T165914Z
+DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 24°F\; highe
- st predicted indoor RH 25%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 21°F\; highe
+ st predicted indoor RH 21%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Open the windows (Sat\, Dec 19\, 2026\, 12:00 PM EST – Sat\, 
- Dec 19\, 2026\, 4:00 PM EST)
+DESCRIPTION:Open the windows (Sat\, Dec 19\, 2026\, 1:00 PM EST – Sat\, D
+ ec 19\, 2026\, 4:00 PM EST)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:openwindow-40.7128--74.006-1797789600@openwindow
-DTSTAMP:20261219T120105Z
+DTSTAMP:20261219T165914Z
 DTSTART:20261220T180000Z
 DTEND:20261220T210000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 30°F\; highe
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 29°F\; highe
  st predicted indoor RH 30%
 LOCATION:New York (example)
 BEGIN:VALARM
@@ -37,19 +37,19 @@ DESCRIPTION:Open the windows (Sun\, Dec 20\, 2026\, 1:00 PM EST – Sun\, D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:openwindow-40.7128--74.006-1797825600@openwindow
-DTSTAMP:20261219T120105Z
-DTSTART:20261221T040000Z
+UID:openwindow-40.7128--74.006-1797832800@openwindow
+DTSTAMP:20261219T165914Z
+DTSTART:20261221T060000Z
 DTEND:20261222T050000Z
 SUMMARY:Windows OK
 DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 22°F\; highe
- st predicted indoor RH 33%
+ st predicted indoor RH 35%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Open the windows (Sun\, Dec 20\, 2026\, 11:00 PM EST – Tue\, 
- Dec 22\, 2026\, 12:00 AM EST)
+DESCRIPTION:Open the windows (Mon\, Dec 21\, 2026\, 1:00 AM EST – Tue\, D
+ ec 22\, 2026\, 12:00 AM EST)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
