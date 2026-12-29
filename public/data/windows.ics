@@ -5,29 +5,13 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Luften Window
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:openwindow-40.7128--74.006-1798527600@openwindow
-DTSTAMP:20261229T105316Z
-DTSTART:20261229T070000Z
-DTEND:20261229T110000Z
-SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 35°F\; highe
- st predicted indoor RH 40%
-LOCATION:New York (example)
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Open the windows (Tue\, Dec 29\, 2026\, 2:00 AM EST – Tue\, D
- ec 29\, 2026\, 6:00 AM EST)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:openwindow-40.7128--74.006-1798552800@openwindow
-DTSTAMP:20261229T105316Z
+DTSTAMP:20261229T184827Z
 DTSTART:20261229T140000Z
 DTEND:20261229T230000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 35°F\; highe
- st predicted indoor RH 39%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 31°F\; highe
+ st predicted indoor RH 37%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
@@ -37,35 +21,35 @@ DESCRIPTION:Open the windows (Tue\, Dec 29\, 2026\, 9:00 AM EST – Tue\, D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:openwindow-40.7128--74.006-1798653600@openwindow
-DTSTAMP:20261229T105316Z
-DTSTART:20261230T180000Z
+UID:openwindow-40.7128--74.006-1798646400@openwindow
+DTSTAMP:20261229T184827Z
+DTSTART:20261230T160000Z
 DTEND:20261230T210000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 31°F\; highe
- st predicted indoor RH 32%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 30°F\; highe
+ st predicted indoor RH 33%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Open the windows (Wed\, Dec 30\, 2026\, 1:00 PM EST – Wed\, D
- ec 30\, 2026\, 4:00 PM EST)
+DESCRIPTION:Open the windows (Wed\, Dec 30\, 2026\, 11:00 AM EST – Wed\, 
+ Dec 30\, 2026\, 4:00 PM EST)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:openwindow-40.7128--74.006-1798736400@openwindow
-DTSTAMP:20261229T105316Z
-DTSTART:20261231T170000Z
-DTEND:20270101T030000Z
+UID:openwindow-40.7128--74.006-1798732800@openwindow
+DTSTAMP:20261229T184827Z
+DTSTART:20261231T160000Z
+DTEND:20270101T040000Z
 SUMMARY:Windows OK
-DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 11°F\; highe
- st predicted indoor RH 19%
+DESCRIPTION:Dew-point limit 41°F\; lowest forecast dew point 18°F\; highe
+ st predicted indoor RH 22%
 LOCATION:New York (example)
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Open the windows (Thu\, Dec 31\, 2026\, 12:00 PM EST – Thu\, 
- Dec 31\, 2026\, 10:00 PM EST)
+DESCRIPTION:Open the windows (Thu\, Dec 31\, 2026\, 11:00 AM EST – Thu\, 
+ Dec 31\, 2026\, 11:00 PM EST)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
